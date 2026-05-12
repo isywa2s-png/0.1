@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 7,
+    "security_level": "CRITICAL",
+    "directory": "C:/SYSTEM/LIFE_GOALS",
+    "status": "ENCRYPTED",
+    "nivel_tag": "IMPOSSÍVEL",
+    "nivel_classe": "nivel-impossivel"
+  },
+  "setup": {
+    "titulo": "FASE 7 - COMANDO FINAL DE EXISTÊNCIA",
+    "pergunta": "Qual maior sonho dos dois?",
+    "resposta": "juntos",
+    "placeholder": "Qual o nosso destino?..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #07: Sempre e para sempre, meu amor. O sistema agora está totalmente livre. ██████████ 100% ❤️",
+    "erro": "ACESSO NEGADO: Este não é o nosso sonho definitivo. Tente novamente.",
+    "animacao_final": "confetti_explosion"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}

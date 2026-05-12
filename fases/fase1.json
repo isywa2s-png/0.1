@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 1,
+    "security_level": "LOW",
+    "directory": "C:/MEMORIES/ORIGIN",
+    "status": "ENCRYPTED",
+    "nivel_tag": "FÁCIL",
+    "nivel_classe": "nivel-facil"
+  },
+  "setup": {
+    "titulo": "FASE 1 - LOCALIZAÇÃO DE ORIGEM",
+    "pergunta": "Qual foi o primeiro lugar que a gente se viu?",
+    "resposta": "padaria",
+    "placeholder": "Digite o local..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #01: Inesquecível... Foi ali que meu coração começou a ser seu sem eu perceber. ██████████ 100% ❤️",
+    "erro": "ACESSO NEGADO: Localização incorreta ou não encontrada no banco de memórias.",
+    "animacao_final": "confetti_basic"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 5,
+    "security_level": "HIGH",
+    "directory": "C:/MEMORIES/FIRST_ROSE",
+    "status": "ENCRYPTED",
+    "nivel_tag": "DIFÍCIL",
+    "nivel_classe": "nivel-dificil"
+  },
+  "setup": {
+    "titulo": "FASE 5 - RECONHECIMENTO DE PADRÕES",
+    "pergunta": "Qual foi a cor da primeira rosa que Ana ganhou?",
+    "resposta": "rosa",
+    "placeholder": "Digite a cor da rosa..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #05: Tão linda e delicada quanto você. ██████████ 100% 🌹",
+    "erro": "CORREÇÃO DE COR NECESSÁRIA: O espectro informado não condiz com o registro fotográfico.",
+    "animacao_final": "confetti_basic"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}

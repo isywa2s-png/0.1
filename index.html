@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>TERMINAL | INTERNAL ACCESS</title>
+    
+    <!-- Google Fonts para a vibe Hacker/Terminal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Link para o CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Biblioteca de Confetes para o final -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- Overlay de ruído para textura de terminal antigo -->
+    <div class="overlay"></div>
+
+    <!-- Container Principal -->
+    <main id="terminal-container">
+        
+        <!-- TELA 1: BOOT DO SISTEMA -->
+        <section id="boot-screen" class="screen active">
+            <div id="boot-log">
+                <!-- Os logs e a barra de progresso serão inseridos via JS -->
+            </div>
+            <div id="boot-action" class="hidden">
+                <p class="welcome-txt">WELCOME ANA. SECURE SYSTEM DETECTED.</p>
+                <button id="start-btn" class="terminal-button">[ INICIAR SISTEMA ]</button>
+            </div>
+        </section>
+
+        <!-- TELA 2: ÁREA DO JOGO (7 FASES) -->
+        <section id="game-screen" class="screen hidden">
+            <div class="terminal-header">
+                <div class="header-left">
+                    <span class="status-prefix">STATUS:</span> 
+                    <span id="difficulty-tag" class="nivel-facil">NÍVEL_FÁCIL</span>
+                </div>
+                <div class="header-right">
+                    <span id="phase-counter">PHASE: 1/7</span>
+                </div>
+            </div>
+            
+            <div id="puzzle-container">
+                <p id="puzzle-hint" class="typing-text"></p>
+                <div class="input-line">
+                    <span class="prompt">></span>
+                    <input type="text" id="user-input" autocomplete="off" spellcheck="false" autofocus>
+                </div>
+                <p id="error-msg" class="error-text hidden">ACESSO NEGADO. CREDENCIAL INCORRETA.</p>
+            </div>
+
+            <div id="memory-unlock" class="hidden">
+                <div class="divider"></div>
+                <p id="memory-text" class="success-msg"></p>
+                <button id="next-phase-btn" class="terminal-button">[ PRÓXIMA FASE ]</button>
+            </div>
+        </section>
+
+        <!-- TELA 3: CARTA FINAL -->
+        <section id="final-screen" class="screen hidden">
+            <div class="heart-animation">
+                <!-- Certifique-se de que a imagem existe na pasta imagens/ -->
+                <img src="imagens/coracao.png" alt="Coração" id="final-heart-icon">
+            </div>
+
+            <div class="letter-wrapper">
+                <h1 class="final-title">SISTEMA TOTALMENTE DESBLOQUEADO</h1>
+                <div id="final-letter" class="letter-content">
+                    <!-- O texto romântico será inserido aqui letra por letra -->
+                </div>
+                
+                <div id="final-actions" class="hidden">
+                    <div class="photo-gallery">
+                        <!-- Certifique-se de que as fotos existem na pasta imagens/ -->
+                        <img src="imagens/foto1.jpg" alt="Nossa Memória 1" class="love-photo">
+                        <img src="imagens/foto2.jpg" alt="Nossa Memória 2" class="love-photo">
+                    </div>
+                    <p class="signature">Com todo o meu amor, Davi ❤️</p>
+                    <button onclick="location.reload()" class="terminal-button" style="margin-top: 20px;">[ REBOOT SYSTEM ]</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link para o Script Externo -->
+    <script src="script.js"></script>
+</body>
+</html>

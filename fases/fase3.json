@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 3,
+    "security_level": "MEDIUM",
+    "directory": "C:/MEMORIES/DREAMS_STADIUM",
+    "status": "ENCRYPTED",
+    "nivel_tag": "MÉDIA",
+    "nivel_classe": "nivel-media"
+  },
+  "setup": {
+    "titulo": "FASE 3 - MAPEAMENTO DE DESTINO",
+    "pergunta": "Qual estádio ambos pretendem ir?",
+    "resposta": "maracanã",
+    "placeholder": "Digite o nome do estádio..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #03: Nosso sonho no templo do futebol! Mal posso esperar para estar lá com você. ██████████ 100% ⚽",
+    "erro": "ROTA NÃO ENCONTRADA: Este destino não consta no nosso GPS de sonhos.",
+    "animacao_final": "confetti_basic"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}

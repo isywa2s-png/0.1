@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 6,
+    "security_level": "HIGH",
+    "directory": "C:/SYSTEM/LOG_MISSING",
+    "status": "ENCRYPTED",
+    "nivel_tag": "DIFÍCIL",
+    "nivel_classe": "nivel-dificil"
+  },
+  "setup": {
+    "titulo": "FASE 6 - MONITORAMENTO DE LATÊNCIA",
+    "pergunta": "Quantos minutos eu aguento ficar sem você?",
+    "resposta": "0 segundos",
+    "placeholder": "Tempo de resistência..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #06: Cada segundo longe é uma tortura... meu sistema não opera sem você. ██████████ 100% ❤️",
+    "erro": "SYSTEM_OVERLOAD: Tempo de espera muito alto. O sistema não suporta tanta distância.",
+    "animacao_final": "confetti_basic"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}

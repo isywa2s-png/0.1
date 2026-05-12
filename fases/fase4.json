@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 4,
+    "security_level": "MEDIUM",
+    "directory": "C:/MEMORIES/ACHIEVEMENTS",
+    "status": "ENCRYPTED",
+    "nivel_tag": "MÉDIA",
+    "nivel_classe": "nivel-media"
+  },
+  "setup": {
+    "titulo": "FASE 4 - REGISTRO DE CONQUISTA",
+    "pergunta": "Qual foi a maior conquista de Davi?",
+    "resposta": "ana",
+    "placeholder": "Digite a conquista..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #04: Com certeza, minha maior e melhor conquista de todas. ██████████ 100% ❤️",
+    "erro": "ACESSO NEGADO: O sistema não reconhece este evento como a conquista principal.",
+    "animacao_final": "confetti_basic"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}

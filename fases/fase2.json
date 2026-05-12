@@ -1,0 +1,26 @@
+{
+  "fase_info": {
+    "id": 2,
+    "security_level": "LOW",
+    "directory": "C:/MEMORIES/GIFTS_01",
+    "status": "ENCRYPTED",
+    "nivel_tag": "FÁCIL",
+    "nivel_classe": "nivel-facil"
+  },
+  "setup": {
+    "titulo": "FASE 2 - PROTOCOLO DE TROCA",
+    "pergunta": "Qual foi o presente que ambos ganharam no 0.1?",
+    "resposta": "camisa de futebol e naninha",
+    "placeholder": "Descreva os presentes..."
+  },
+  "feedback": {
+    "mensagemSucesso": "MEMÓRIA DESBLOQUEADA #02: Os melhores presentes para a melhor pessoa! ██████████ 100% ❤️",
+    "erro": "DADOS INCONSISTENTES: O sistema não reconhece esses itens no inventário de 0.1.",
+    "animacao_final": "confetti_basic"
+  },
+  "config": {
+    "typing_speed": 40,
+    "case_sensitive": false,
+    "allow_hints": true
+  }
+}
